@@ -2,7 +2,7 @@ This tutorial will teach you how to rip N64 scenes and import them into Blender 
 
 ## What You'll Need
 
-* [Blender 3.6+](https://www.blender.org/download/releases/3-6/)
+* [Blender 3.6](https://www.blender.org/download/releases/3-6/)
 * [RMG v0.2.4](https://github.com/Rosalie241/RMG/releases/v0.2.4): Download `RMG-Portable-Windows64-v0.2.4.zip`
 * [Latest GLideN64-SceneRipper plugin](https://github.com/scurest/GLideN64-SceneRipper/releases/tag/github-actions): Download `GLideN64-xxxxxxx-Windows-Mupen64Plus-Qt-x64.zip`
 * [Latest GLR Importer addon](https://github.com/scurest/blender-import-glr/releases/tag/latest): Download `io_import_glr-latest.zip`
