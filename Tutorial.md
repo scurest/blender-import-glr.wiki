@@ -1,4 +1,4 @@
-This tutorial will teach you how to rip N64 scenes and import them into Blender on Windows.
+This tutorial will teach you how to rip N64 models from an emulator by using a special video plugin, and then import those rips into Blender.
 
 ## What You'll Need
 
