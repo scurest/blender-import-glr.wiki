@@ -125,6 +125,6 @@ You can also disable fog at import time by turning off the **Enable Fog** import
 
 Shaders will not export to OBJ/DAE/FBX/glTF by default, since the shaders are designed to be N64-accurate, instead of export-compatible. You can run [this script](https://gist.github.com/scurest/2d4d61c4b0de1e585a23f86ca7e385ee) after import to convert the shaders to an exportable form. Paste the script into the text editor, ensure the objects you want to change are selected, and hit the Run Script button.
 
-Note that this only preserves a single texture as the diffuse texture, which is highly lossy. How much it damages the appearance will depend on the game.
+It works by simply picking one texture to become the diffuse texture and ignoring everything else, which is highly lossy. How much it damages the appearance will depend on the game.
 
 ![](tut/export-before-after.jpg)
